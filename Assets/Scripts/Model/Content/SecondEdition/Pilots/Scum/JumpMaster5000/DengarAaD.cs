@@ -38,7 +38,8 @@ namespace Ship.SecondEdition.JumpMaster5000
 
             PilotNameCanonical = "dengar-armedanddangerous";
 
-
+            MustHaveUpgrades.Add(typeof(R2G8));
+            MustHaveUpgrades.Add(typeof(SynchronisedHandling));
             MustHaveUpgrades.Add(typeof(PunishingOne));
         }
     }
